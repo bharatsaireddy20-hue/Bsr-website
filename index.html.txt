@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BSR VIDEOS - Nellore | Swayamvaram Style Wedding Photography</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
+body{background:#0a0000;color:#fff;text-align:center}
+header{padding:60px 20px;background:linear-gradient(180deg,#4a0000,#000)}
+h1{font-size:52px;color:#FFD700;letter-spacing:4px}
+h2{color:#FFD700;margin:25px 0;font-size:30px}
+p{color:#f5e6c8;margin:8px 0;font-size:17px;line-height:1.6}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:15px 32px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
+.btn2{background:#FFD700;color:#7a0000}
+.hero{width:100%;max-width:650px;height:340px;background:#3a0000;border:2px solid #FFD700;border-radius:15px;margin:20px auto;display:flex;align-items:center;justify-content:center;color:#FFD700;font-size:22px}
+.card{background:#1a0000;border:1px solid #FFD700;border-radius:15px;padding:25px;margin:15px auto;max-width:460px;text-align:left}
+.card h3{color:#FFD700}
+.price{font-size:28px;color:#FFD700;font-weight:bold;margin:10px 0}
+section{padding:35px 20px}
+.badge{background:#FFD700;color:#7a0000;padding:4px 12px;border-radius:20px;font-size:12px;font-weight:bold}
+.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.gbox{width:170px;height:170px;background:#2a0000;border-radius:12px;border:1px solid #FFD700;display:flex;align-items:center;justify-content:center;color:#f5e6c8}
+footer{padding:20px;color:#aaa;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>BSR VIDEOS</h1>
+<p>💍 Swayamvaram Style - Premium Telugu Wedding Photography - Nellore 💍</p>
+<p>Mee Prema Katha ni - Beautiful Memories Ga Marchutham!</p>
+<div class="hero">📸 NEE BEST PELLI PHOTO
